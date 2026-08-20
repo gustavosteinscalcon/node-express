@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "nome": "Smartphone Samsung Galaxy S24 Ultra",
+    "preco": 6999.00
+  },
+  {
+    "id": 2,
+    "nome": "Notebook Dell XPS 13",
+    "preco": 8499.90
+  },
+  {
+    "id": 3,
+    "nome": "Fone de Ouvido Bluetooth Sony WH-1000XM5",
+    "preco": 2199.00
+  },
+  {
+    "id": 4,
+    "nome": "Smartwatch Apple Watch Series 9",
+    "preco": 3299.00
+  },
+  {
+    "id": 5,
+    "nome": "Monitor Gamer LG UltraGear 27\" OLED",
+    "preco": 2899.50
+  }
+]
